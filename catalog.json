@@ -7,6 +7,7 @@
       "version": "0.13.15",
       "platform": "darwin-arm64",
       "distribution": "mirror",
+      "modes": ["mesh", "gaussian"],
       "url": "https://github.com/muq9738/uav-tools-engines/releases/download/uv-0.13.15/uv-aarch64-apple-darwin.tar.gz",
       "upstream": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-apple-darwin.tar.gz",
       "bytes": 14977747,
@@ -18,21 +19,11 @@
       "version": "0.13.15",
       "platform": "windows-amd64",
       "distribution": "mirror",
+      "modes": ["mesh", "gaussian"],
       "url": "https://github.com/muq9738/uav-tools-engines/releases/download/uv-0.13.15/uv-x86_64-pc-windows-msvc.zip",
       "upstream": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip",
       "bytes": 16060919,
       "sha256": "acd56d3aa1f34368c52f7f5d3230abdf3e17f43247c396c0096821f5219b5c6c"
-    },
-    {
-      "category": "training",
-      "component": "gsplat",
-      "version": "v1.5.3",
-      "platform": "windows-amd64",
-      "distribution": "mirror",
-      "url": "https://github.com/muq9738/uav-tools-engines/releases/download/gsplat-1.5.3-pt24cu124/gsplat-1.5.3%2Bpt24cu124-cp310-cp310-win_amd64.whl",
-      "upstream": "https://github.com/nerfstudio-project/gsplat/releases/download/v1.5.3/gsplat-1.5.3%2Bpt24cu124-cp310-cp310-win_amd64.whl",
-      "bytes": 21906595,
-      "sha256": "62fae62e2cf233233527ba890fd322825476118edd4bd27a4e6cb36b1723003e"
     },
     {
       "category": "photogrammetry",
@@ -40,10 +31,35 @@
       "version": "4.2.1",
       "platform": "windows-amd64",
       "distribution": "upstream",
+      "modes": ["mesh", "gaussian"],
       "url": "https://github.com/colmap/colmap/releases/download/4.2.1/colmap-x64-windows-cuda.zip",
       "upstream": "https://github.com/colmap/colmap/releases/download/4.2.1/colmap-x64-windows-cuda.zip",
       "bytes": 414666626,
       "sha256": "e9c5cbd84c2ea986d2e970a2473fc2d2e6b34a2cdcf5d3df2765c319a63af881"
+    },
+    {
+      "category": "mesh-texturing",
+      "component": "texrecon",
+      "version": "2026.12",
+      "platform": "windows-amd64",
+      "distribution": "mirror",
+      "modes": ["mesh"],
+      "url": "https://github.com/muq9738/uav-tools-engines/releases/download/texrecon-win64-2026.12/texrecon-win64-bundle.zip",
+      "upstream": "https://github.com/nmoehrle/mvs-texturing",
+      "bytes": 4748144,
+      "sha256": "db4655029fa13d9e38e61f856d7fc6af08b9c6d6b918d1b7ce23bf11932e687d"
+    },
+    {
+      "category": "gaussian-cuda",
+      "component": "gsplat",
+      "version": "v1.5.3",
+      "platform": "windows-amd64",
+      "distribution": "mirror",
+      "modes": ["mesh", "gaussian"],
+      "url": "https://github.com/muq9738/uav-tools-engines/releases/download/gsplat-1.5.3-pt24cu124/gsplat-1.5.3%2Bpt24cu124-cp310-cp310-win_amd64.whl",
+      "upstream": "https://github.com/nerfstudio-project/gsplat/releases/download/v1.5.3/gsplat-1.5.3%2Bpt24cu124-cp310-cp310-win_amd64.whl",
+      "bytes": 21906595,
+      "sha256": "62fae62e2cf233233527ba890fd322825476118edd4bd27a4e6cb36b1723003e"
     }
   ]
 }
